@@ -1,0 +1,1388 @@
+{
+  "sheet_name": "slime_sprite_sheet",
+  "source_image": "/Users/juanfernandez/Downloads/Gemini_Generated_Image_wxprnswxprnswxpr.png",
+  "source_size": [
+    2816,
+    1536
+  ],
+  "export_dir": "/Users/juanfernandez/.hermes/plugins/slime-watchers/assets/slime-sheet",
+  "grid_x_lines": [
+    277,
+    495,
+    727,
+    959,
+    1212,
+    1451,
+    1686,
+    1919,
+    2152,
+    2386,
+    2599,
+    2811
+  ],
+  "grid_y_lines": [
+    248,
+    381,
+    507,
+    635,
+    764,
+    892,
+    1020,
+    1147,
+    1275,
+    1403,
+    1513
+  ],
+  "rows": [
+    {
+      "index": 0,
+      "name": "Slime Rojo",
+      "slug": "slime_rojo",
+      "frames": [
+        {
+          "index": 0,
+          "name": "Idle",
+          "filename": "slime_rojo_idle.png",
+          "box": [
+            277,
+            248,
+            495,
+            381
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Move 1",
+          "filename": "slime_rojo_move_1.png",
+          "box": [
+            495,
+            248,
+            727,
+            381
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Move 2",
+          "filename": "slime_rojo_move_2.png",
+          "box": [
+            727,
+            248,
+            959,
+            381
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Jump Start",
+          "filename": "slime_rojo_jump_start.png",
+          "box": [
+            959,
+            248,
+            1212,
+            381
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Jump Mid",
+          "filename": "slime_rojo_jump_mid.png",
+          "box": [
+            1212,
+            248,
+            1451,
+            381
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Jump Land",
+          "filename": "slime_rojo_jump_land.png",
+          "box": [
+            1451,
+            248,
+            1686,
+            381
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Attack 1",
+          "filename": "slime_rojo_attack_1.png",
+          "box": [
+            1686,
+            248,
+            1919,
+            381
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Attack 2",
+          "filename": "slime_rojo_attack_2.png",
+          "box": [
+            1919,
+            248,
+            2152,
+            381
+          ]
+        },
+        {
+          "index": 8,
+          "name": "Hit",
+          "filename": "slime_rojo_hit.png",
+          "box": [
+            2152,
+            248,
+            2386,
+            381
+          ]
+        },
+        {
+          "index": 9,
+          "name": "Die 1",
+          "filename": "slime_rojo_die_1.png",
+          "box": [
+            2386,
+            248,
+            2599,
+            381
+          ]
+        },
+        {
+          "index": 10,
+          "name": "Die 2",
+          "filename": "slime_rojo_die_2.png",
+          "box": [
+            2599,
+            248,
+            2811,
+            381
+          ]
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "name": "Slime Naranja",
+      "slug": "slime_naranja",
+      "frames": [
+        {
+          "index": 0,
+          "name": "Idle",
+          "filename": "slime_naranja_idle.png",
+          "box": [
+            277,
+            381,
+            495,
+            507
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Move 1",
+          "filename": "slime_naranja_move_1.png",
+          "box": [
+            495,
+            381,
+            727,
+            507
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Move 2",
+          "filename": "slime_naranja_move_2.png",
+          "box": [
+            727,
+            381,
+            959,
+            507
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Jump Start",
+          "filename": "slime_naranja_jump_start.png",
+          "box": [
+            959,
+            381,
+            1212,
+            507
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Jump Mid",
+          "filename": "slime_naranja_jump_mid.png",
+          "box": [
+            1212,
+            381,
+            1451,
+            507
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Jump Land",
+          "filename": "slime_naranja_jump_land.png",
+          "box": [
+            1451,
+            381,
+            1686,
+            507
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Attack 1",
+          "filename": "slime_naranja_attack_1.png",
+          "box": [
+            1686,
+            381,
+            1919,
+            507
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Attack 2",
+          "filename": "slime_naranja_attack_2.png",
+          "box": [
+            1919,
+            381,
+            2152,
+            507
+          ]
+        },
+        {
+          "index": 8,
+          "name": "Hit",
+          "filename": "slime_naranja_hit.png",
+          "box": [
+            2152,
+            381,
+            2386,
+            507
+          ]
+        },
+        {
+          "index": 9,
+          "name": "Die 1",
+          "filename": "slime_naranja_die_1.png",
+          "box": [
+            2386,
+            381,
+            2599,
+            507
+          ]
+        },
+        {
+          "index": 10,
+          "name": "Die 2",
+          "filename": "slime_naranja_die_2.png",
+          "box": [
+            2599,
+            381,
+            2811,
+            507
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Slime Amarillo",
+      "slug": "slime_amarillo",
+      "frames": [
+        {
+          "index": 0,
+          "name": "Idle",
+          "filename": "slime_amarillo_idle.png",
+          "box": [
+            277,
+            507,
+            495,
+            635
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Move 1",
+          "filename": "slime_amarillo_move_1.png",
+          "box": [
+            495,
+            507,
+            727,
+            635
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Move 2",
+          "filename": "slime_amarillo_move_2.png",
+          "box": [
+            727,
+            507,
+            959,
+            635
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Jump Start",
+          "filename": "slime_amarillo_jump_start.png",
+          "box": [
+            959,
+            507,
+            1212,
+            635
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Jump Mid",
+          "filename": "slime_amarillo_jump_mid.png",
+          "box": [
+            1212,
+            507,
+            1451,
+            635
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Jump Land",
+          "filename": "slime_amarillo_jump_land.png",
+          "box": [
+            1451,
+            507,
+            1686,
+            635
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Attack 1",
+          "filename": "slime_amarillo_attack_1.png",
+          "box": [
+            1686,
+            507,
+            1919,
+            635
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Attack 2",
+          "filename": "slime_amarillo_attack_2.png",
+          "box": [
+            1919,
+            507,
+            2152,
+            635
+          ]
+        },
+        {
+          "index": 8,
+          "name": "Hit",
+          "filename": "slime_amarillo_hit.png",
+          "box": [
+            2152,
+            507,
+            2386,
+            635
+          ]
+        },
+        {
+          "index": 9,
+          "name": "Die 1",
+          "filename": "slime_amarillo_die_1.png",
+          "box": [
+            2386,
+            507,
+            2599,
+            635
+          ]
+        },
+        {
+          "index": 10,
+          "name": "Die 2",
+          "filename": "slime_amarillo_die_2.png",
+          "box": [
+            2599,
+            507,
+            2811,
+            635
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Slime Verde",
+      "slug": "slime_verde",
+      "frames": [
+        {
+          "index": 0,
+          "name": "Idle",
+          "filename": "slime_verde_idle.png",
+          "box": [
+            277,
+            635,
+            495,
+            764
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Move 1",
+          "filename": "slime_verde_move_1.png",
+          "box": [
+            495,
+            635,
+            727,
+            764
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Move 2",
+          "filename": "slime_verde_move_2.png",
+          "box": [
+            727,
+            635,
+            959,
+            764
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Jump Start",
+          "filename": "slime_verde_jump_start.png",
+          "box": [
+            959,
+            635,
+            1212,
+            764
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Jump Mid",
+          "filename": "slime_verde_jump_mid.png",
+          "box": [
+            1212,
+            635,
+            1451,
+            764
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Jump Land",
+          "filename": "slime_verde_jump_land.png",
+          "box": [
+            1451,
+            635,
+            1686,
+            764
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Attack 1",
+          "filename": "slime_verde_attack_1.png",
+          "box": [
+            1686,
+            635,
+            1919,
+            764
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Attack 2",
+          "filename": "slime_verde_attack_2.png",
+          "box": [
+            1919,
+            635,
+            2152,
+            764
+          ]
+        },
+        {
+          "index": 8,
+          "name": "Hit",
+          "filename": "slime_verde_hit.png",
+          "box": [
+            2152,
+            635,
+            2386,
+            764
+          ]
+        },
+        {
+          "index": 9,
+          "name": "Die 1",
+          "filename": "slime_verde_die_1.png",
+          "box": [
+            2386,
+            635,
+            2599,
+            764
+          ]
+        },
+        {
+          "index": 10,
+          "name": "Die 2",
+          "filename": "slime_verde_die_2.png",
+          "box": [
+            2599,
+            635,
+            2811,
+            764
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Slime Cian",
+      "slug": "slime_cian",
+      "frames": [
+        {
+          "index": 0,
+          "name": "Idle",
+          "filename": "slime_cian_idle.png",
+          "box": [
+            277,
+            764,
+            495,
+            892
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Move 1",
+          "filename": "slime_cian_move_1.png",
+          "box": [
+            495,
+            764,
+            727,
+            892
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Move 2",
+          "filename": "slime_cian_move_2.png",
+          "box": [
+            727,
+            764,
+            959,
+            892
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Jump Start",
+          "filename": "slime_cian_jump_start.png",
+          "box": [
+            959,
+            764,
+            1212,
+            892
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Jump Mid",
+          "filename": "slime_cian_jump_mid.png",
+          "box": [
+            1212,
+            764,
+            1451,
+            892
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Jump Land",
+          "filename": "slime_cian_jump_land.png",
+          "box": [
+            1451,
+            764,
+            1686,
+            892
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Attack 1",
+          "filename": "slime_cian_attack_1.png",
+          "box": [
+            1686,
+            764,
+            1919,
+            892
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Attack 2",
+          "filename": "slime_cian_attack_2.png",
+          "box": [
+            1919,
+            764,
+            2152,
+            892
+          ]
+        },
+        {
+          "index": 8,
+          "name": "Hit",
+          "filename": "slime_cian_hit.png",
+          "box": [
+            2152,
+            764,
+            2386,
+            892
+          ]
+        },
+        {
+          "index": 9,
+          "name": "Die 1",
+          "filename": "slime_cian_die_1.png",
+          "box": [
+            2386,
+            764,
+            2599,
+            892
+          ]
+        },
+        {
+          "index": 10,
+          "name": "Die 2",
+          "filename": "slime_cian_die_2.png",
+          "box": [
+            2599,
+            764,
+            2811,
+            892
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Slime Azul",
+      "slug": "slime_azul",
+      "frames": [
+        {
+          "index": 0,
+          "name": "Idle",
+          "filename": "slime_azul_idle.png",
+          "box": [
+            277,
+            892,
+            495,
+            1020
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Move 1",
+          "filename": "slime_azul_move_1.png",
+          "box": [
+            495,
+            892,
+            727,
+            1020
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Move 2",
+          "filename": "slime_azul_move_2.png",
+          "box": [
+            727,
+            892,
+            959,
+            1020
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Jump Start",
+          "filename": "slime_azul_jump_start.png",
+          "box": [
+            959,
+            892,
+            1212,
+            1020
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Jump Mid",
+          "filename": "slime_azul_jump_mid.png",
+          "box": [
+            1212,
+            892,
+            1451,
+            1020
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Jump Land",
+          "filename": "slime_azul_jump_land.png",
+          "box": [
+            1451,
+            892,
+            1686,
+            1020
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Attack 1",
+          "filename": "slime_azul_attack_1.png",
+          "box": [
+            1686,
+            892,
+            1919,
+            1020
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Attack 2",
+          "filename": "slime_azul_attack_2.png",
+          "box": [
+            1919,
+            892,
+            2152,
+            1020
+          ]
+        },
+        {
+          "index": 8,
+          "name": "Hit",
+          "filename": "slime_azul_hit.png",
+          "box": [
+            2152,
+            892,
+            2386,
+            1020
+          ]
+        },
+        {
+          "index": 9,
+          "name": "Die 1",
+          "filename": "slime_azul_die_1.png",
+          "box": [
+            2386,
+            892,
+            2599,
+            1020
+          ]
+        },
+        {
+          "index": 10,
+          "name": "Die 2",
+          "filename": "slime_azul_die_2.png",
+          "box": [
+            2599,
+            892,
+            2811,
+            1020
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Slime Púrpura",
+      "slug": "slime_purpura",
+      "frames": [
+        {
+          "index": 0,
+          "name": "Idle",
+          "filename": "slime_purpura_idle.png",
+          "box": [
+            277,
+            1020,
+            495,
+            1147
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Move 1",
+          "filename": "slime_purpura_move_1.png",
+          "box": [
+            495,
+            1020,
+            727,
+            1147
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Move 2",
+          "filename": "slime_purpura_move_2.png",
+          "box": [
+            727,
+            1020,
+            959,
+            1147
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Jump Start",
+          "filename": "slime_purpura_jump_start.png",
+          "box": [
+            959,
+            1020,
+            1212,
+            1147
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Jump Mid",
+          "filename": "slime_purpura_jump_mid.png",
+          "box": [
+            1212,
+            1020,
+            1451,
+            1147
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Jump Land",
+          "filename": "slime_purpura_jump_land.png",
+          "box": [
+            1451,
+            1020,
+            1686,
+            1147
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Attack 1",
+          "filename": "slime_purpura_attack_1.png",
+          "box": [
+            1686,
+            1020,
+            1919,
+            1147
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Attack 2",
+          "filename": "slime_purpura_attack_2.png",
+          "box": [
+            1919,
+            1020,
+            2152,
+            1147
+          ]
+        },
+        {
+          "index": 8,
+          "name": "Hit",
+          "filename": "slime_purpura_hit.png",
+          "box": [
+            2152,
+            1020,
+            2386,
+            1147
+          ]
+        },
+        {
+          "index": 9,
+          "name": "Die 1",
+          "filename": "slime_purpura_die_1.png",
+          "box": [
+            2386,
+            1020,
+            2599,
+            1147
+          ]
+        },
+        {
+          "index": 10,
+          "name": "Die 2",
+          "filename": "slime_purpura_die_2.png",
+          "box": [
+            2599,
+            1020,
+            2811,
+            1147
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Slime Magenta",
+      "slug": "slime_magenta",
+      "frames": [
+        {
+          "index": 0,
+          "name": "Idle",
+          "filename": "slime_magenta_idle.png",
+          "box": [
+            277,
+            1147,
+            495,
+            1275
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Move 1",
+          "filename": "slime_magenta_move_1.png",
+          "box": [
+            495,
+            1147,
+            727,
+            1275
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Move 2",
+          "filename": "slime_magenta_move_2.png",
+          "box": [
+            727,
+            1147,
+            959,
+            1275
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Jump Start",
+          "filename": "slime_magenta_jump_start.png",
+          "box": [
+            959,
+            1147,
+            1212,
+            1275
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Jump Mid",
+          "filename": "slime_magenta_jump_mid.png",
+          "box": [
+            1212,
+            1147,
+            1451,
+            1275
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Jump Land",
+          "filename": "slime_magenta_jump_land.png",
+          "box": [
+            1451,
+            1147,
+            1686,
+            1275
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Attack 1",
+          "filename": "slime_magenta_attack_1.png",
+          "box": [
+            1686,
+            1147,
+            1919,
+            1275
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Attack 2",
+          "filename": "slime_magenta_attack_2.png",
+          "box": [
+            1919,
+            1147,
+            2152,
+            1275
+          ]
+        },
+        {
+          "index": 8,
+          "name": "Hit",
+          "filename": "slime_magenta_hit.png",
+          "box": [
+            2152,
+            1147,
+            2386,
+            1275
+          ]
+        },
+        {
+          "index": 9,
+          "name": "Die 1",
+          "filename": "slime_magenta_die_1.png",
+          "box": [
+            2386,
+            1147,
+            2599,
+            1275
+          ]
+        },
+        {
+          "index": 10,
+          "name": "Die 2",
+          "filename": "slime_magenta_die_2.png",
+          "box": [
+            2599,
+            1147,
+            2811,
+            1275
+          ]
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "name": "Slime Marrón",
+      "slug": "slime_marron",
+      "frames": [
+        {
+          "index": 0,
+          "name": "Idle",
+          "filename": "slime_marron_idle.png",
+          "box": [
+            277,
+            1275,
+            495,
+            1403
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Move 1",
+          "filename": "slime_marron_move_1.png",
+          "box": [
+            495,
+            1275,
+            727,
+            1403
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Move 2",
+          "filename": "slime_marron_move_2.png",
+          "box": [
+            727,
+            1275,
+            959,
+            1403
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Jump Start",
+          "filename": "slime_marron_jump_start.png",
+          "box": [
+            959,
+            1275,
+            1212,
+            1403
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Jump Mid",
+          "filename": "slime_marron_jump_mid.png",
+          "box": [
+            1212,
+            1275,
+            1451,
+            1403
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Jump Land",
+          "filename": "slime_marron_jump_land.png",
+          "box": [
+            1451,
+            1275,
+            1686,
+            1403
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Attack 1",
+          "filename": "slime_marron_attack_1.png",
+          "box": [
+            1686,
+            1275,
+            1919,
+            1403
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Attack 2",
+          "filename": "slime_marron_attack_2.png",
+          "box": [
+            1919,
+            1275,
+            2152,
+            1403
+          ]
+        },
+        {
+          "index": 8,
+          "name": "Hit",
+          "filename": "slime_marron_hit.png",
+          "box": [
+            2152,
+            1275,
+            2386,
+            1403
+          ]
+        },
+        {
+          "index": 9,
+          "name": "Die 1",
+          "filename": "slime_marron_die_1.png",
+          "box": [
+            2386,
+            1275,
+            2599,
+            1403
+          ]
+        },
+        {
+          "index": 10,
+          "name": "Die 2",
+          "filename": "slime_marron_die_2.png",
+          "box": [
+            2599,
+            1275,
+            2811,
+            1403
+          ]
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "name": "Slime Blanco",
+      "slug": "slime_blanco",
+      "frames": [
+        {
+          "index": 0,
+          "name": "Idle",
+          "filename": "slime_blanco_idle.png",
+          "box": [
+            277,
+            1403,
+            495,
+            1513
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Move 1",
+          "filename": "slime_blanco_move_1.png",
+          "box": [
+            495,
+            1403,
+            727,
+            1513
+          ]
+        },
+        {
+          "index": 2,
+          "name": "Move 2",
+          "filename": "slime_blanco_move_2.png",
+          "box": [
+            727,
+            1403,
+            959,
+            1513
+          ]
+        },
+        {
+          "index": 3,
+          "name": "Jump Start",
+          "filename": "slime_blanco_jump_start.png",
+          "box": [
+            959,
+            1403,
+            1212,
+            1513
+          ]
+        },
+        {
+          "index": 4,
+          "name": "Jump Mid",
+          "filename": "slime_blanco_jump_mid.png",
+          "box": [
+            1212,
+            1403,
+            1451,
+            1513
+          ]
+        },
+        {
+          "index": 5,
+          "name": "Jump Land",
+          "filename": "slime_blanco_jump_land.png",
+          "box": [
+            1451,
+            1403,
+            1686,
+            1513
+          ]
+        },
+        {
+          "index": 6,
+          "name": "Attack 1",
+          "filename": "slime_blanco_attack_1.png",
+          "box": [
+            1686,
+            1403,
+            1919,
+            1513
+          ]
+        },
+        {
+          "index": 7,
+          "name": "Attack 2",
+          "filename": "slime_blanco_attack_2.png",
+          "box": [
+            1919,
+            1403,
+            2152,
+            1513
+          ]
+        },
+        {
+          "index": 8,
+          "name": "Hit",
+          "filename": "slime_blanco_hit.png",
+          "box": [
+            2152,
+            1403,
+            2386,
+            1513
+          ]
+        },
+        {
+          "index": 9,
+          "name": "Die 1",
+          "filename": "slime_blanco_die_1.png",
+          "box": [
+            2386,
+            1403,
+            2599,
+            1513
+          ]
+        },
+        {
+          "index": 10,
+          "name": "Die 2",
+          "filename": "slime_blanco_die_2.png",
+          "box": [
+            2599,
+            1403,
+            2811,
+            1513
+          ]
+        }
+      ]
+    }
+  ],
+  "columns": [
+    {
+      "index": 0,
+      "name": "Idle"
+    },
+    {
+      "index": 1,
+      "name": "Move 1"
+    },
+    {
+      "index": 2,
+      "name": "Move 2"
+    },
+    {
+      "index": 3,
+      "name": "Jump Start"
+    },
+    {
+      "index": 4,
+      "name": "Jump Mid"
+    },
+    {
+      "index": 5,
+      "name": "Jump Land"
+    },
+    {
+      "index": 6,
+      "name": "Attack 1"
+    },
+    {
+      "index": 7,
+      "name": "Attack 2"
+    },
+    {
+      "index": 8,
+      "name": "Hit"
+    },
+    {
+      "index": 9,
+      "name": "Die 1"
+    },
+    {
+      "index": 10,
+      "name": "Die 2"
+    }
+  ],
+  "state_map": {
+    "idle": [
+      "Idle"
+    ],
+    "working": [
+      "Move 1",
+      "Move 2"
+    ],
+    "thinking": [
+      "Jump Start",
+      "Jump Mid"
+    ],
+    "celebrating": [
+      "Jump Start",
+      "Jump Mid",
+      "Jump Land"
+    ],
+    "sleeping": [
+      "Idle"
+    ],
+    "error": [
+      "Hit"
+    ]
+  }
+}
